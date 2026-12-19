@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environments, logs, and temporary files
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Large / regenerable model training artifacts (curated small checkpoints may be committed)
+results/runs/*/final.pth
+results/runs/*/best.pth
+models/*_last.pth

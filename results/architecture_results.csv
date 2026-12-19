@@ -1,0 +1,4 @@
+architecture,parameters,best_val,final_train,convergence_episode
+Shallow,17410,369.0,75.85,170
+Deep,42562,183.4,77.2,
+Wide,3586,230.8,120.75,165
