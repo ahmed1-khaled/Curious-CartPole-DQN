@@ -36,3 +36,7 @@ desktop.ini
 results/runs/*/final.pth
 results/runs/*/best.pth
 models/*_last.pth
+# Regenerable experiment tables and logs (curated README assets stay tracked)
+results/*.csv
+results/baseline/*.json
+results/baseline/*.csv

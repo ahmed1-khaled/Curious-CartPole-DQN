@@ -4,9 +4,8 @@
 
 A study-oriented implementation of **Deep Q-Learning (DQN)** for Gymnasium's
 `CartPole-v1`, built for a Computational Cognitive Science course project.
-The repository includes a modular Python implementation, recorded training and
-experiment results, visualizations, an executed project notebook, a guided
-notebook, Arabic study notes, and lightweight automated tests.
+The repository includes a modular Python implementation, one executed project
+notebook, curated result visualizations, Arabic study notes, and automated tests.
 
 > **Reproducibility note:** results below describe the recorded runs included
 > with this repository. They are not a guarantee that a fresh training run will
@@ -48,7 +47,7 @@ are held at zero while position and angle vary.
 
 ![Architecture comparison](results/figures/architecture_results.png)
 
-Each chart reflects one recorded run per configuration; see the CSV files and limitations below before drawing conclusions.
+Each chart reflects one recorded run per configuration; treat comparisons as exploratory.
 
 ### Recorded demonstrations
 
@@ -65,13 +64,11 @@ compact demonstrations and are not raw Gymnasium screen recordings.
   checkpoint utilities, evaluation, plotting, and GIF demo.
 - `notebooks/CartPole_6_Tasks_8_Members.ipynb` — full executed team notebook
   with saved outputs and the six task sections.
-- `notebooks/CartPole_DQN_Walkthrough.ipynb` — shorter guided notebook with
-  explanations and small exercises.
 - `docs/STUDY_GUIDE_AR.md` — Arabic A-to-Z explanation, equations, cognitive
   science connections, and oral-exam prompts.
 - `docs/PROJECT_REPORT.md` — project overview, method, recorded results, and
   limitations, without student IDs.
-- `results/` — curated result tables, figures, logs, and demonstrations.
+- `results/` - curated figures and compact GIF demonstrations shown above.
 - `tests/` — quick unit and smoke tests.
 - `scripts/` — entry points for fresh baseline training and experiments.
 
