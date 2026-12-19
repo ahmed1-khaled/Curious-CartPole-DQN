@@ -1,5 +1,7 @@
 # Curious CartPole — Deep Q-Network
 
+[![Tests](https://github.com/ahmed1-khaled/Curious-CartPole-DQN/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmed1-khaled/Curious-CartPole-DQN/actions/workflows/tests.yml) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+
 A study-oriented implementation of **Deep Q-Learning (DQN)** for Gymnasium's
 `CartPole-v1`, built for a Computational Cognitive Science course project.
 The repository includes a modular Python implementation, recorded training and
